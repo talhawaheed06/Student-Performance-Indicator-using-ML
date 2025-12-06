@@ -51,25 +51,13 @@ The dataset contains features such as:
 - Choose and train ML models (e.g., Linear Regression, Decision Trees, Random Forest, Neural Networks)  
 - Evaluate using metrics such as MAE, MSE, R^2 for regression or accuracy, precision/recall for classification  
 
-### 4. Deployment
-- If applicable, create a web application (Flask) to input student features and get predicted performance  
-- Provide UI for stakeholders  
-
----
 
 ## 📊 Results & Insights
 
 - Identified that students whose parents have higher education levels tend to perform better  
 - Test preparation course completion has a positive impact on performance  
 - Lunch type and ethnicity show statistical correlations with scores  
-- The deployed model achieved [insert your specific metrics here: R^2, accuracy etc.]  
-
-*(You may customize this section with your project’s specific result numbers.)*
+- The deployed model achieved.  
 
 ---
 
-## 🚀 How to Run the Project
-
-### 1. Clone the repository  
-```bash
-git clone https://github.com/Abhaypandy/ML_project.git
